@@ -1,0 +1,151 @@
+{
+  "id": "星辰变-序章",
+  "name": "星辰变·序章",
+  "cover": "封面.png",
+  "description": "改编自热门小说《星辰变》，序章讲述主角叶凡初入青云门的经历。",
+  "status": "制作中",
+  "statusOptions": ["策划中", "制作中", "后期", "完成"],
+  "targetDuration": 120,
+  "shots": [
+    {
+      "id": "shot_01",
+      "name": "开场-星空古堡",
+      "description": "远景，星空背景下，一座哥特式古堡耸立于悬崖之巅。镜头缓慢推进，云层在城堡周围流动。",
+      "dialogue": "(旁白) 在遥远的星域，有一座被世人遗忘的城堡...",
+      "duration": 5,
+      "status": "素材确认",
+      "characters": [],
+      "scenes": ["青云山"],
+      "mdFile": "分镜/分镜_01_开场.md",
+      "assets": [
+        {
+          "id": "asset_01_01",
+          "tool": "即梦",
+          "prompt": "星空背景下，哥特式古堡耸立于悬崖之巅，云层流动，国漫画风，精致线条，电影级光影，8K",
+          "resultFile": "素材产出/镜01_尝试1.png",
+          "rating": 4,
+          "adopted": true,
+          "note": "氛围到位，古堡细节丰富"
+        }
+      ]
+    },
+    {
+      "id": "shot_02",
+      "name": "主角登场-叶凡",
+      "description": "中景，叶凡从山道走来，白衣飘动，腰间佩剑。镜头跟随主角移动。",
+      "dialogue": "",
+      "duration": 5,
+      "status": "脚本完成",
+      "characters": ["主角-叶凡"],
+      "scenes": ["青云山"],
+      "mdFile": "分镜/分镜_02_主角登场.md",
+      "assets": []
+    },
+    {
+      "id": "shot_03",
+      "name": "青云门大殿",
+      "description": "全景，大殿内庄严宏伟，长老端坐上方。叶凡跪拜行礼。",
+      "dialogue": "(长老) 从今日起，你便是我青云门弟子。",
+      "duration": 5,
+      "status": "脚本完成",
+      "characters": ["主角-叶凡"],
+      "scenes": ["大殿"],
+      "mdFile": "分镜/分镜_03_大殿.md",
+      "assets": []
+    },
+    {
+      "id": "shot_04",
+      "name": "剑道修炼",
+      "description": "特写→中景，叶凡挥剑，剑气纵横。慢动作展示剑招细节。",
+      "dialogue": "",
+      "duration": 5,
+      "status": "未开始",
+      "characters": ["主角-叶凡"],
+      "scenes": ["青云山"],
+      "mdFile": "分镜/分镜_04_修炼.md",
+      "assets": []
+    },
+    {
+      "id": "shot_05",
+      "name": "危机降临",
+      "description": "远景→近景，黑云压城，妖兽来袭。青云门弟子集结。",
+      "dialogue": "(弟子) 妖兽来袭！",
+      "duration": 5,
+      "status": "未开始",
+      "characters": ["主角-叶凡"],
+      "scenes": ["青云山"],
+      "mdFile": "分镜/分镜_05_危机.md",
+      "assets": []
+    },
+    {
+      "id": "shot_06",
+      "name": "叶凡迎战",
+      "description": "中景，叶凡拔剑，眼神坚定。高燃特效——剑气爆发，金色光芒。",
+      "dialogue": "(叶凡) 来吧！",
+      "duration": 5,
+      "status": "未开始",
+      "characters": ["主角-叶凡"],
+      "scenes": ["青云山"],
+      "mdFile": "分镜/分镜_06_迎战.md",
+      "assets": []
+    }
+  ],
+  "characters": [
+    {
+      "id": "char_01",
+      "name": "主角-叶凡",
+      "folder": "角色库/主角-叶凡/",
+      "mdFile": "角色库/主角-叶凡/README.md"
+    },
+    {
+      "id": "char_02",
+      "name": "女主-林月",
+      "folder": "角色库/女主-林月/",
+      "mdFile": "角色库/女主-林月/README.md"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_01",
+      "name": "青云山",
+      "folder": "场景库/青云山/",
+      "mdFile": "场景库/青云山/README.md"
+    },
+    {
+      "id": "scene_02",
+      "name": "大殿",
+      "folder": "场景库/大殿/",
+      "mdFile": "场景库/大殿/README.md"
+    }
+  ],
+  "prompts": [
+    {
+      "id": "prompt_01",
+      "tool": "即梦",
+      "category": "场景-远景",
+      "content": "星空背景下，哥特式古堡耸立于悬崖之巅，云层流动，国漫画风，精致线条，电影级光影，8K",
+      "relatedShot": "shot_01",
+      "rating": 4
+    },
+    {
+      "id": "prompt_02",
+      "tool": "即梦",
+      "category": "角色-正面特写",
+      "content": "一位18岁中国少年，剑眉星目，黑色长发束起，身穿白色青云门道袍，腰间佩剑，左眉有细疤，半身像，国漫画风，精致线条，柔和光影",
+      "relatedShot": "shot_02",
+      "rating": 0
+    }
+  ],
+  "effects": [
+    {
+      "id": "effect_01",
+      "name": "剑气爆发",
+      "category": "能量爆发",
+      "prompt": "金色剑气从剑身爆发，光效粒子扩散，国漫画风，高燃特效，动态光线",
+      "referenceFile": "",
+      "relatedShot": "shot_06"
+    }
+  ],
+  "createdAt": "2026-05-20",
+  "updatedAt": "2026-06-03"
+}

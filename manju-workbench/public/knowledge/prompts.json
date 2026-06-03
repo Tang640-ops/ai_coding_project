@@ -1,0 +1,67 @@
+{
+  "templates": [
+    {
+      "id": "tpl_01",
+      "name": "国漫画风通用画质增强",
+      "tool": "即梦",
+      "category": "画质增强",
+      "content": "高质量，精致线条，柔和光影，国漫画风，电影级画质，8K分辨率",
+      "tags": ["通用", "画质"],
+      "createdAt": "2026-05-20"
+    },
+    {
+      "id": "tpl_02",
+      "name": "国漫画风通用画质增强（可灵版）",
+      "tool": "可灵",
+      "category": "画质增强",
+      "content": "masterpiece, best quality, chinese anime style, clean lines, soft lighting, cinematic, 8K",
+      "tags": ["通用", "画质"],
+      "createdAt": "2026-05-20"
+    },
+    {
+      "id": "tpl_03",
+      "name": "仙侠人物通用模板",
+      "tool": "即梦",
+      "category": "人物",
+      "content": "一位仙侠角色，精致五官，国漫画风，道袍飘动，仙气缭绕，柔和光影，半身像",
+      "tags": ["人物", "仙侠"],
+      "createdAt": "2026-05-25"
+    },
+    {
+      "id": "tpl_04",
+      "name": "史诗级远景模板",
+      "tool": "即梦",
+      "category": "场景",
+      "content": "史诗级远景，宏大场景，云雾缭绕，国漫画风，电影级构图，8K画质，精致细节",
+      "tags": ["场景", "远景"],
+      "createdAt": "2026-05-28"
+    },
+    {
+      "id": "tpl_05",
+      "name": "战斗特效-能量爆发",
+      "tool": "即梦",
+      "category": "特效",
+      "content": "能量爆发特效，金色光芒，粒子扩散，冲击波效果，国漫画风，动态光影，高燃",
+      "tags": ["特效", "战斗", "能量"],
+      "createdAt": "2026-06-01"
+    },
+    {
+      "id": "tpl_06",
+      "name": "图生视频-镜头推进",
+      "tool": "可灵",
+      "category": "视频",
+      "content": "slow camera push in, cinematic movement, smooth motion, 5 seconds, high quality",
+      "tags": ["视频", "运镜"],
+      "createdAt": "2026-06-02"
+    },
+    {
+      "id": "tpl_07",
+      "name": "图生视频-微风飘动",
+      "tool": "可灵",
+      "category": "视频",
+      "content": "gentle wind blowing, clothes and hair flowing naturally, subtle movement, ambient atmosphere",
+      "tags": ["视频", "动态"],
+      "createdAt": "2026-06-02"
+    }
+  ]
+}

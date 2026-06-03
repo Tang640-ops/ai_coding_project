@@ -1,0 +1,18 @@
+{
+  "notes": [
+    {
+      "id": "note_01",
+      "title": "即梦 vs 可灵 角色一致性对比",
+      "file": "note_01.md",
+      "category": "工具对比",
+      "createdAt": "2026-05-28"
+    },
+    {
+      "id": "note_02",
+      "title": "国漫风格 prompt 调优心得",
+      "file": "note_02.md",
+      "category": "提示词技巧",
+      "createdAt": "2026-06-01"
+    }
+  ]
+}

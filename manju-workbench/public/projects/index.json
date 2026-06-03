@@ -1,0 +1,26 @@
+[
+  {
+    "id": "星辰变-序章",
+    "name": "星辰变·序章",
+    "cover": "封面.png",
+    "description": "改编自热门小说《星辰变》，序章讲述主角叶凡初入青云门的经历。",
+    "status": "制作中",
+    "targetDuration": 120,
+    "shotCount": 6,
+    "completedShots": 2,
+    "createdAt": "2026-05-20",
+    "updatedAt": "2026-06-03"
+  },
+  {
+    "id": "剑来-序章",
+    "name": "剑来·序章",
+    "cover": "封面.png",
+    "description": "改编自《剑来》，序章讲述陈平安的少年时代与剑道启蒙。",
+    "status": "策划中",
+    "targetDuration": 30,
+    "shotCount": 4,
+    "completedShots": 0,
+    "createdAt": "2026-06-01",
+    "updatedAt": "2026-06-01"
+  }
+]

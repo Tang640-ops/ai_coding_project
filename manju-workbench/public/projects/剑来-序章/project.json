@@ -1,0 +1,72 @@
+{
+  "id": "剑来-序章",
+  "name": "剑来·序章",
+  "cover": "封面.png",
+  "description": "改编自《剑来》，序章讲述陈平安的少年时代与剑道启蒙。",
+  "status": "策划中",
+  "statusOptions": ["策划中", "制作中", "后期", "完成"],
+  "targetDuration": 30,
+  "shots": [
+    {
+      "id": "shot_01",
+      "name": "泥瓶巷",
+      "description": "俯瞰泥瓶巷，清晨薄雾，陈平安走出家门。",
+      "dialogue": "",
+      "duration": 5,
+      "status": "未开始",
+      "characters": ["主角-陈平安"],
+      "scenes": [],
+      "mdFile": "分镜/分镜_01_泥瓶巷.md",
+      "assets": []
+    },
+    {
+      "id": "shot_02",
+      "name": "剑道启蒙",
+      "description": "陈平安握剑，眼中倒映剑光。",
+      "dialogue": "",
+      "duration": 5,
+      "status": "未开始",
+      "characters": ["主角-陈平安"],
+      "scenes": [],
+      "mdFile": "分镜/分镜_02_剑道.md",
+      "assets": []
+    },
+    {
+      "id": "shot_03",
+      "name": "初见剑灵",
+      "description": "剑中灵光闪现，神秘氛围。",
+      "dialogue": "(剑灵) 你终于来了...",
+      "duration": 5,
+      "status": "未开始",
+      "characters": ["主角-陈平安"],
+      "scenes": [],
+      "mdFile": "分镜/分镜_03_剑灵.md",
+      "assets": []
+    },
+    {
+      "id": "shot_04",
+      "name": "决心",
+      "description": "陈平安眼神坚定，握紧剑柄。",
+      "dialogue": "(陈平安) 我，陈平安，今日起修剑道！",
+      "duration": 5,
+      "status": "未开始",
+      "characters": ["主角-陈平安"],
+      "scenes": [],
+      "mdFile": "分镜/分镜_04_决心.md",
+      "assets": []
+    }
+  ],
+  "characters": [
+    {
+      "id": "char_01",
+      "name": "主角-陈平安",
+      "folder": "角色库/主角-陈平安/",
+      "mdFile": "角色库/主角-陈平安/README.md"
+    }
+  ],
+  "scenes": [],
+  "prompts": [],
+  "effects": [],
+  "createdAt": "2026-06-01",
+  "updatedAt": "2026-06-01"
+}

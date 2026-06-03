@@ -1,0 +1,49 @@
+{
+  "effects": [
+    {
+      "id": "eff_01",
+      "name": "剑气纵横",
+      "category": "能量爆发",
+      "description": "角色挥剑时产生的剑气特效，适合战斗场景",
+      "prompt": "金色剑气从剑身爆发，光效粒子扩散，国漫画风，高燃特效，动态光线，冲击波",
+      "referenceFile": "",
+      "createdAt": "2026-06-01"
+    },
+    {
+      "id": "eff_02",
+      "name": "速度线",
+      "category": "速度线",
+      "description": "快速移动时的速度线特效，增强动感",
+      "prompt": "motion lines, speed effect, dynamic movement, anime style, action scene",
+      "referenceFile": "",
+      "createdAt": "2026-06-01"
+    },
+    {
+      "id": "eff_03",
+      "name": "冲击波",
+      "category": "冲击波",
+      "description": "能量碰撞产生的环形冲击波",
+      "prompt": "环形冲击波扩散，白色光圈，地面碎裂，尘土飞扬，国漫画风，高燃",
+      "referenceFile": "",
+      "createdAt": "2026-06-02"
+    },
+    {
+      "id": "eff_04",
+      "name": "粒子飘散",
+      "category": "粒子效果",
+      "description": "魔法或能量释放后的粒子飘散效果",
+      "prompt": "金色粒子飘散，光点飞舞，梦幻氛围，国漫画风，柔光效果，唯美",
+      "referenceFile": "",
+      "createdAt": "2026-06-02"
+    },
+    {
+      "id": "eff_05",
+      "name": "烟雾缭绕",
+      "category": "氛围",
+      "description": "仙侠场景常用烟雾氛围",
+      "prompt": "白色烟雾缭绕，云雾流动，仙气飘飘，国漫画风，氛围感，动态烟雾",
+      "referenceFile": "",
+      "createdAt": "2026-06-03"
+    }
+  ]
+}
